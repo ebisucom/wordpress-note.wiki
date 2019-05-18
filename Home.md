@@ -1,1 +1,2 @@
-Welcome to the wordpress-note wiki!
+『グーテンベルク時代のWordPressノート  テーマの作り方（入門編）』<br>のサポートwiki です。
+訂正等があれば掲載していきます。
