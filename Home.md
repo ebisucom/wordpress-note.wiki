@@ -3,6 +3,11 @@
 
 すでにお求めいただいている書籍の更新については「[Amazon Kindle（電子書籍）の更新について](https://ep.ebisu.com/update/)」を参照してください。
 
+### 2020年8月12日　WordPress 5.5対応［速報版］
+
+* 本書で作成するテーマでは、修正が必要な問題は見られませんでした。
+* 詳しくは「[WordPress 5.5のテーマへの影響［速報版］](https://ebisu.com/note/wordpress-5-5-on-book-samples/)」を参照してください。
+
 ###  2020年5月12日　第3版に更新しました
 
 * 第3版に更新し、WordPress 5.4に対応しました。
