@@ -1,7 +1,14 @@
 『グーテンベルク時代のWordPressノート  テーマの作り方（入門編）』のサポートwiki です。  
 訂正等があれば掲載していきます。
 
-### サポートPDF
+##  補足情報
+
+▼P.132　バーの表示位置調整にmargin-bottomを使っている理由
+
+CSS Gridで「align-self: end」を適用し、配置先（grid-row: head）の下部に揃えているためです。「align-self: end」を適用しなかった場合はmargin-topで表示位置を調整します。
+
+
+## サポートPDF
 
 #### 2021年9月21日　サポートPDFを更新
 
