@@ -3,6 +3,14 @@
 
 ##  補足情報
 
+CSSグリッドについての詳細な解説は本書では行っていません。『[HTML5 ＆ CSS3 デザイン　現場の新標準ガイド【第２版】](https://ebisu.com/html5-css3-practical-design-guide-2/)』や『[作って学ぶ　HTML ＆CSS モダンコーディング](https://ebisu.com/html-css-modern-coding/)』で詳しく解説していますので参考にしてください。
+
+▼P.122　grid-auto-flowでリンクが横並びになる理由
+
+grid-auto-flowを「column」と指定した場合、グリッドアイテムは上から下、左から右へ並びます。ただし、これは「列を追加する処理」と考えることもできます。そのため、行列の構造を自動生成させた場合は列が増えることになり横並びになります。
+
+リンク数に応じた設定を不要にするためgrid-auto-flowを使っています。
+
 ▼P.132　バーの表示位置調整にmargin-bottomを使っている理由
 
 CSS Gridで「align-self: end」を適用し、配置先（grid-row: head）の下部に揃えているためです。「align-self: end」を適用しなかった場合はmargin-topで表示位置を調整します。
